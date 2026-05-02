@@ -15,10 +15,10 @@ from sklearn.metrics import (
 )
 
 # Download data and you can change the path according to your data and path or source 
-path = kagglehub.dataset_download("thedevastator/online-shopping-consumer-behavior-dataset")
-
+path = kagglehub.dataset_download("rakeshrau/social-network-ads")
 print("Path to dataset files:", path)
- #show all folder that exist 
+
+#show all folder that exist 
 print(os.listdir(path))
 csv_file = os.path.join(path, 'Social_Network_Ads.csv')
 df = pd.read_csv(csv_file)
